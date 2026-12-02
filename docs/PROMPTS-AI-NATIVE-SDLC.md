@@ -30,57 +30,103 @@ These rules come from `docs/execution-skill.md`, `docs/editorial-discipline-skil
 ### 1. Intent — define a new task
 
 ```text
-We are working on IceTrip, a private, bilingual (PL/EN) guide to a 12-day trip around Iceland. First read the relevant project files and the applicable rules in `docs/execution-skill.md` and `docs/editorial-discipline-skill.md`. Determine what problem my request should solve, who it affects, what visible outcome is expected, and which constraints and existing features must be preserved.
+We are working on IceTrip, a private, bilingual (PL/EN) guide to a 12-day
+trip around Iceland. First read the relevant project files and the
+applicable rules in `docs/execution-skill.md` and
+`docs/editorial-discipline-skill.md`. Determine what problem my request
+should solve, who it affects, what visible outcome is expected, and which
+constraints and existing features must be preserved.
 
-Inspect the code and project materials before making assumptions. Separate facts from unknowns, and ask only questions that cannot be resolved from the repository or a reliable source. Prepare a short statement of intent, acceptance criteria, and risks. Do not change code at this stage.
+Inspect the code and project materials before making assumptions. Separate
+facts from unknowns, and ask only questions that cannot be resolved from the
+repository or a reliable source. Prepare a short statement of intent,
+acceptance criteria, and risks. Do not change code at this stage.
 ```
 
 ### 2. Design — specify the change
 
 ```text
-Based on the accepted intent and existing code, prepare a concise specification for the IceTrip change. Describe the behavior in Polish and English, the effect on desktop and mobile (including a 320 px viewport), keyboard and screen-reader accessibility, SEO/metadata, and effects on existing routes and components where relevant.
+Based on the accepted intent and existing code, prepare a concise
+specification for the IceTrip change. Describe the behavior in Polish and
+English, the effect on desktop and mobile (including a 320 px viewport),
+keyboard and screen-reader accessibility, SEO/metadata, and effects on
+existing routes and components where relevant.
 
-Keep WCAG 2.2 AA as an interface requirement. For travel content, preserve facts, dates, distances, and sources; do not add unverified information. Identify conflicts and risks before implementation. Do not introduce features or changes outside the requested scope.
+Keep WCAG 2.2 AA as an interface requirement. For travel content, preserve
+facts, dates, distances, and sources; do not add unverified information.
+Identify conflicts and risks before implementation. Do not introduce
+features or changes outside the requested scope.
 ```
 
 ### 3. Build plan — plan before changing files
 
 ```text
-Plan the accepted specification in the current repository. List the specific files, order of work, required PL/EN behavior, regression risks, and how the acceptance criteria can be checked. Account for the current code and already installed dependencies.
+Plan the accepted specification in the current repository. List the specific
+files, order of work, required PL/EN behavior, regression risks, and how the
+acceptance criteria can be checked. Account for the current code and already
+installed dependencies.
 
-Do not install or update tools, Node.js, or packages. Do not change unrelated files. Do not begin implementation; show the plan first and identify decisions that need my approval.
+Do not install or update tools, Node.js, or packages. Do not change
+unrelated files. Do not begin implementation; show the plan first and
+identify decisions that need my approval.
 ```
 
 ### 4. Build — implement the accepted plan
 
 ```text
-Implement the accepted plan in the IceTrip project. Change only the files needed for the task, preserve the existing style and working features, and leave the solution complete. Do not leave stubs, visible placeholders, `TODO`s, or unfinished sections.
+Implement the accepted plan in the IceTrip project. Change only the files
+needed for the task, preserve the existing style and working features, and
+leave the solution complete. Do not leave stubs, visible placeholders,
+`TODO`s, or unfinished sections.
 
-Do not install, update, or reconfigure Node.js, packages, package managers, or system tools; use the existing environment. If the code reveals a significant problem that requires changing the plan, explain the change and update the plan. Do not deploy or publish content.
+Do not install, update, or reconfigure Node.js, packages, package managers,
+or system tools; use the existing environment. If the code reveals a
+significant problem that requires changing the plan, explain the change and
+update the plan. Do not deploy or publish content.
 ```
 
 ### 5. Travel content — edit copy and routes
 
 ```text
-Update the specified IceTrip content using the supplied source material. Prepare matching Polish and English versions while preserving meaning, dates, stop order, lodging, distances, driving times, and route links. Do not recalculate or change approved data without a reason and verification.
+Update the specified IceTrip content using the supplied source material.
+Prepare matching Polish and English versions while preserving meaning,
+dates, stop order, lodging, distances, driving times, and route links. Do
+not recalculate or change approved data without a reason and verification.
 
-Write concise, concrete copy for use on a phone while travelling. Remove repetition and promotional language. Preserve warnings, booking conditions, and practical advice. Date changeable information or verify it against a current source. Do not show text such as “AdSense placeholder” or sample advertising IDs. Do not add facts that are absent from the source material and reliable references.
+Write concise, concrete copy for use on a phone while travelling. Remove
+repetition and promotional language. Preserve warnings, booking conditions,
+and practical advice. Date changeable information or verify it against a
+current source. Do not show text such as “AdSense placeholder” or sample
+advertising IDs. Do not add facts that are absent from the source material
+and reliable references.
 ```
 
 ### 6. Test — review the result
 
 ```text
-Review the change against the accepted criteria and plan. Inspect the diff, completeness of the PL/EN versions, and the task-relevant behavior, accessibility, responsiveness, and metadata. If I asked you to run a test, build, or browser check, use the existing scripts and environment without installing dependencies. Otherwise, do not add or run tests.
+Review the change against the accepted criteria and plan. Inspect the diff,
+completeness of the PL/EN versions, and the task-relevant behavior,
+accessibility, responsiveness, and metadata. If I asked you to run a test,
+build, or browser check, use the existing scripts and environment without
+installing dependencies. Otherwise, do not add or run tests.
 
-State exactly what you checked, the result, and what remains unverified. Do not claim a check succeeded if it could not be completed.
+State exactly what you checked, the result, and what remains unverified. Do
+not claim a check succeeded if it could not be completed.
 ```
 
 ### 7. Deploy and maintain — close the loop
 
 ```text
-Prepare the change for review: compare it with the intent, specification, and plan; check whether project documentation or instructions need an update. Give a concise summary, list changed files, report the checks actually performed, and list any actions that still need to happen in an external dashboard (for example Vercel, AdSense, or Google Search Console).
+Prepare the change for review: compare it with the intent, specification,
+and plan; check whether project documentation or instructions need an
+update. Give a concise summary, list changed files, report the checks
+actually performed, and list any actions that still need to happen in an
+external dashboard (for example Vercel, AdSense, or Google Search Console).
 
-Do not deploy, push changes, create a commit, or change external settings unless I specifically ask you to do so. If the problem is unresolved, record the known facts, attempts already made, and the next concrete step so the next conversation does not repeat the diagnosis from scratch.
+Do not deploy, push changes, create a commit, or change external settings
+unless I specifically ask you to do so. If the problem is unresolved, record
+the known facts, attempts already made, and the next concrete step so the
+next conversation does not repeat the diagnosis from scratch.
 ```
 
 ## How to use this pack
